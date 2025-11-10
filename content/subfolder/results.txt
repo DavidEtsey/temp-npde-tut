@@ -1,0 +1,2 @@
+Hello there this is the result: This is first txt file
+ This is a test text file
